@@ -1,0 +1,22 @@
+:root{--f:#0b3d33;--g:#0a8a6c;--l:#9bd13c;--bg:#eef7f2;--r:#f58b88}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#16302a;font:16px/1.5 Figtree,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1;color:var(--f)}
+nav{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:16px;padding:14px 5%;background:var(--f)}
+nav a{color:#fff;text-decoration:none;cursor:pointer}nav a:first-child{margin-right:auto;font-weight:800;color:var(--l)}
+main{max-width:1050px;margin:auto;padding:24px}
+.hero{display:grid;grid-template-columns:2fr 1fr;align-items:center;min-height:65vh}.hero h1{font-size:clamp(2.5rem,8vw,5.5rem);margin:0;animation:up .8s both}
+.orb{font-size:5rem;width:220px;height:220px;border-radius:50%;display:grid;place-items:center;margin:auto;background:conic-gradient(var(--g),var(--l),var(--g));animation:spin 8s linear infinite}
+.orb span{animation:spin 8s linear infinite reverse}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:#fff;border-radius:18px;padding:18px;animation:up .6s both;transition:.3s}.grid .card:hover{transform:translateY(-8px) rotate(-.5deg);box-shadow:0 16px 30px #0a8a6c33}
+.ico{font-size:3.5rem}
+button,.btn{background:var(--g);color:#fff;border:0;border-radius:30px;padding:10px 20px;font:600 1rem Figtree,sans-serif;cursor:pointer;text-decoration:none;display:inline-block;transition:.2s}
+button:hover,.btn:hover{background:var(--f);transform:scale(1.04)}button:disabled{opacity:.4}
+input,select{width:100%;padding:11px;margin:6px 0;border:1px solid #bcd8ce;border-radius:10px;font:inherit}
+.box{max-width:460px;margin:auto}.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.big{font:800 3rem 'Bricolage Grotesque';color:var(--g)}
+#pop{position:fixed;left:50%;bottom:30px;translate:-50% 200px;background:var(--f);color:#fff;padding:16px 26px;border-radius:14px;transition:.5s cubic-bezier(.3,1.5,.5,1);z-index:9;visibility:hidden}
+#pop.on{translate:-50% 0;visibility:visible}
+@keyframes up{from{opacity:0;transform:translateY(30px)}}@keyframes spin{to{rotate:360deg}}
+@media(max-width:700px){.hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
